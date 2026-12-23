@@ -1,0 +1,329 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="2000" viewBox="0 0 1120 2000" role="img" aria-labelledby="title desc">
+<title id="title">Speedup by workload</title><desc id="desc">Go strings.Index ÷ faststd/strings.Index   /   Log scale   /   Dots show ratios of medians. Lines span paired rounds.</desc>
+<rect width="1120" height="2000" fill="#ffffff"/><g font-family="Arial, Helvetica, sans-serif">
+<text x="40" y="36" font-size="14" fill="#00756a" text-anchor="start" font-weight="700">FASTSTD   /   STRINGS.INDEX</text>
+<text x="40" y="78" font-size="31" fill="#102b3f" text-anchor="start" font-weight="700">Speedup by workload</text>
+<text x="40" y="109" font-size="17" fill="#486174" text-anchor="start" font-weight="400">Go strings.Index ÷ faststd/strings.Index   /   Log scale   /   Dots show ratios of medians. Lines span paired rounds.</text>
+<rect x="28" y="138" width="1064" height="36" rx="4" fill="#eff4f7"/>
+<text x="40" y="162" font-size="15" fill="#00756a" text-anchor="start" font-weight="700">ORIGINAL 45</text>
+<text x="960" y="162" font-size="14" fill="#486174" text-anchor="end" font-weight="700">SPEEDUP</text>
+<text x="1078" y="162" font-size="14" fill="#486174" text-anchor="end" font-weight="700">WINS</text>
+<text x="316" y="162" font-size="13" fill="#486174" text-anchor="middle" font-weight="400">0.25×</text>
+<path d="M316 174L316 1614" stroke="#dbe5ea" stroke-width="1"/>
+<text x="365" y="162" font-size="13" fill="#486174" text-anchor="middle" font-weight="400">0.5×</text>
+<path d="M365 174L365 1614" stroke="#dbe5ea" stroke-width="1"/>
+<text x="414" y="162" font-size="13" fill="#486174" text-anchor="middle" font-weight="400">1×</text>
+<path d="M414 174L414 1614" stroke="#102b3f" stroke-width="2"/>
+<text x="463" y="162" font-size="13" fill="#486174" text-anchor="middle" font-weight="400">2×</text>
+<path d="M463 174L463 1614" stroke="#dbe5ea" stroke-width="1"/>
+<text x="512" y="162" font-size="13" fill="#486174" text-anchor="middle" font-weight="400">4×</text>
+<path d="M512 174L512 1614" stroke="#dbe5ea" stroke-width="1"/>
+<text x="561" y="162" font-size="13" fill="#486174" text-anchor="middle" font-weight="400">8×</text>
+<path d="M561 174L561 1614" stroke="#dbe5ea" stroke-width="1"/>
+<text x="611" y="162" font-size="13" fill="#486174" text-anchor="middle" font-weight="400">16×</text>
+<path d="M611 174L611 1614" stroke="#dbe5ea" stroke-width="1"/>
+<text x="660" y="162" font-size="13" fill="#486174" text-anchor="middle" font-weight="400">32×</text>
+<path d="M660 174L660 1614" stroke="#dbe5ea" stroke-width="1"/>
+<text x="709" y="162" font-size="13" fill="#486174" text-anchor="middle" font-weight="400">64×</text>
+<path d="M709 174L709 1614" stroke="#dbe5ea" stroke-width="1"/>
+<text x="758" y="162" font-size="13" fill="#486174" text-anchor="middle" font-weight="400">128×</text>
+<path d="M758 174L758 1614" stroke="#dbe5ea" stroke-width="1"/>
+<text x="807" y="162" font-size="13" fill="#486174" text-anchor="middle" font-weight="400">256×</text>
+<path d="M807 174L807 1614" stroke="#dbe5ea" stroke-width="1"/>
+<text x="856" y="162" font-size="13" fill="#486174" text-anchor="middle" font-weight="400">512×</text>
+<path d="M856 174L856 1614" stroke="#dbe5ea" stroke-width="1"/>
+<text x="40" y="195" font-size="16" fill="#102b3f" text-anchor="start" font-weight="400">Short/URL</text>
+<path d="M359 190L443 190" stroke="#9db1bf" stroke-width="4"/>
+<circle cx="417" cy="190" r="6" fill="#00756a" stroke="white" stroke-width="1.25"/>
+<text x="960" y="195" font-size="16" fill="#00756a" text-anchor="end" font-weight="700">1.045×</text>
+<text x="1078" y="195" font-size="16" fill="#102b3f" text-anchor="end" font-weight="400">7 / 12</text>
+<text x="40" y="227" font-size="16" fill="#102b3f" text-anchor="start" font-weight="400">Early/Byte</text>
+<path d="M375 222L427 222" stroke="#9db1bf" stroke-width="4"/>
+<circle cx="422" cy="222" r="6" fill="#00756a" stroke="white" stroke-width="1.25"/>
+<text x="960" y="227" font-size="16" fill="#00756a" text-anchor="end" font-weight="700">1.121×</text>
+<text x="1078" y="227" font-size="16" fill="#102b3f" text-anchor="end" font-weight="400">10 / 12</text>
+<text x="40" y="259" font-size="16" fill="#102b3f" text-anchor="start" font-weight="400">Text/Middle</text>
+<path d="M416 254L436 254" stroke="#9db1bf" stroke-width="4"/>
+<circle cx="426" cy="254" r="6" fill="#00756a" stroke="white" stroke-width="1.25"/>
+<text x="960" y="259" font-size="16" fill="#00756a" text-anchor="end" font-weight="700">1.175×</text>
+<text x="1078" y="259" font-size="16" fill="#102b3f" text-anchor="end" font-weight="400">12 / 12</text>
+<text x="40" y="291" font-size="16" fill="#102b3f" text-anchor="start" font-weight="400">Long/EarlyShared</text>
+<path d="M395 286L441 286" stroke="#9db1bf" stroke-width="4"/>
+<circle cx="427" cy="286" r="6" fill="#00756a" stroke="white" stroke-width="1.25"/>
+<text x="960" y="291" font-size="16" fill="#00756a" text-anchor="end" font-weight="700">1.194×</text>
+<text x="1078" y="291" font-size="16" fill="#102b3f" text-anchor="end" font-weight="400">11 / 12</text>
+<text x="40" y="323" font-size="16" fill="#102b3f" text-anchor="start" font-weight="400">Text/AbsentFirst</text>
+<path d="M419 318L440 318" stroke="#9db1bf" stroke-width="4"/>
+<circle cx="435" cy="318" r="6" fill="#00756a" stroke="white" stroke-width="1.25"/>
+<text x="960" y="323" font-size="16" fill="#00756a" text-anchor="end" font-weight="700">1.341×</text>
+<text x="1078" y="323" font-size="16" fill="#102b3f" text-anchor="end" font-weight="400">12 / 12</text>
+<text x="40" y="355" font-size="16" fill="#102b3f" text-anchor="start" font-weight="400">Early/First</text>
+<path d="M382 350L450 350" stroke="#9db1bf" stroke-width="4"/>
+<circle cx="435" cy="350" r="6" fill="#00756a" stroke="white" stroke-width="1.25"/>
+<text x="960" y="355" font-size="16" fill="#00756a" text-anchor="end" font-weight="700">1.350×</text>
+<text x="1078" y="355" font-size="16" fill="#102b3f" text-anchor="end" font-weight="400">11 / 12</text>
+<text x="40" y="387" font-size="16" fill="#102b3f" text-anchor="start" font-weight="400">Long/Early</text>
+<path d="M422 382L448 382" stroke="#9db1bf" stroke-width="4"/>
+<circle cx="439" cy="382" r="6" fill="#00756a" stroke="white" stroke-width="1.25"/>
+<text x="960" y="387" font-size="16" fill="#00756a" text-anchor="end" font-weight="700">1.415×</text>
+<text x="1078" y="387" font-size="16" fill="#102b3f" text-anchor="end" font-weight="400">12 / 12</text>
+<text x="40" y="419" font-size="16" fill="#102b3f" text-anchor="start" font-weight="400">Short/Miss</text>
+<path d="M433 414L449 414" stroke="#9db1bf" stroke-width="4"/>
+<circle cx="439" cy="414" r="6" fill="#00756a" stroke="white" stroke-width="1.25"/>
+<text x="960" y="419" font-size="16" fill="#00756a" text-anchor="end" font-weight="700">1.430×</text>
+<text x="1078" y="419" font-size="16" fill="#102b3f" text-anchor="end" font-weight="400">12 / 12</text>
+<text x="40" y="451" font-size="16" fill="#102b3f" text-anchor="start" font-weight="400">Early/Within32</text>
+<path d="M440 446L483 446" stroke="#9db1bf" stroke-width="4"/>
+<circle cx="444" cy="446" r="6" fill="#00756a" stroke="white" stroke-width="1.25"/>
+<text x="960" y="451" font-size="16" fill="#00756a" text-anchor="end" font-weight="700">1.527×</text>
+<text x="1078" y="451" font-size="16" fill="#102b3f" text-anchor="end" font-weight="400">12 / 12</text>
+<text x="40" y="483" font-size="16" fill="#102b3f" text-anchor="start" font-weight="400">Binary/Miss</text>
+<path d="M435 478L474 478" stroke="#9db1bf" stroke-width="4"/>
+<circle cx="466" cy="478" r="6" fill="#00756a" stroke="white" stroke-width="1.25"/>
+<text x="960" y="483" font-size="16" fill="#00756a" text-anchor="end" font-weight="700">2.065×</text>
+<text x="1078" y="483" font-size="16" fill="#102b3f" text-anchor="end" font-weight="400">12 / 12</text>
+<text x="40" y="515" font-size="16" fill="#102b3f" text-anchor="start" font-weight="400">Binary/Late</text>
+<path d="M455 510L507 510" stroke="#9db1bf" stroke-width="4"/>
+<circle cx="466" cy="510" r="6" fill="#00756a" stroke="white" stroke-width="1.25"/>
+<text x="960" y="515" font-size="16" fill="#00756a" text-anchor="end" font-weight="700">2.073×</text>
+<text x="1078" y="515" font-size="16" fill="#102b3f" text-anchor="end" font-weight="400">12 / 12</text>
+<text x="40" y="547" font-size="16" fill="#102b3f" text-anchor="start" font-weight="400">Source/48B</text>
+<path d="M448 542L498 542" stroke="#9db1bf" stroke-width="4"/>
+<circle cx="469" cy="542" r="6" fill="#00756a" stroke="white" stroke-width="1.25"/>
+<text x="960" y="547" font-size="16" fill="#00756a" text-anchor="end" font-weight="700">2.158×</text>
+<text x="1078" y="547" font-size="16" fill="#102b3f" text-anchor="end" font-weight="400">12 / 12</text>
+<text x="40" y="579" font-size="16" fill="#102b3f" text-anchor="start" font-weight="400">Binary/SmallAlphabet</text>
+<path d="M452 574L491 574" stroke="#9db1bf" stroke-width="4"/>
+<circle cx="471" cy="574" r="6" fill="#00756a" stroke="white" stroke-width="1.25"/>
+<text x="960" y="579" font-size="16" fill="#00756a" text-anchor="end" font-weight="700">2.232×</text>
+<text x="1078" y="579" font-size="16" fill="#102b3f" text-anchor="end" font-weight="400">12 / 12</text>
+<text x="40" y="611" font-size="16" fill="#102b3f" text-anchor="start" font-weight="400">Short/96B</text>
+<path d="M462 606L484 606" stroke="#9db1bf" stroke-width="4"/>
+<circle cx="472" cy="606" r="6" fill="#00756a" stroke="white" stroke-width="1.25"/>
+<text x="960" y="611" font-size="16" fill="#00756a" text-anchor="end" font-weight="700">2.277×</text>
+<text x="1078" y="611" font-size="16" fill="#102b3f" text-anchor="end" font-weight="400">12 / 12</text>
+<text x="40" y="643" font-size="16" fill="#102b3f" text-anchor="start" font-weight="400">Dense/NearMiss</text>
+<path d="M456 638L494 638" stroke="#9db1bf" stroke-width="4"/>
+<circle cx="473" cy="638" r="6" fill="#00756a" stroke="white" stroke-width="1.25"/>
+<text x="960" y="643" font-size="16" fill="#00756a" text-anchor="end" font-weight="700">2.295×</text>
+<text x="1078" y="643" font-size="16" fill="#102b3f" text-anchor="end" font-weight="400">12 / 12</text>
+<text x="40" y="675" font-size="16" fill="#102b3f" text-anchor="start" font-weight="400">Binary/1MiB</text>
+<path d="M477 670L531 670" stroke="#9db1bf" stroke-width="4"/>
+<circle cx="487" cy="670" r="6" fill="#00756a" stroke="white" stroke-width="1.25"/>
+<text x="960" y="675" font-size="16" fill="#00756a" text-anchor="end" font-weight="700">2.790×</text>
+<text x="1078" y="675" font-size="16" fill="#102b3f" text-anchor="end" font-weight="400">12 / 12</text>
+<text x="40" y="707" font-size="16" fill="#102b3f" text-anchor="start" font-weight="400">Source/256B</text>
+<path d="M464 702L517 702" stroke="#9db1bf" stroke-width="4"/>
+<circle cx="500" cy="702" r="6" fill="#00756a" stroke="white" stroke-width="1.25"/>
+<text x="960" y="707" font-size="16" fill="#00756a" text-anchor="end" font-weight="700">3.375×</text>
+<text x="1078" y="707" font-size="16" fill="#102b3f" text-anchor="end" font-weight="400">12 / 12</text>
+<text x="40" y="739" font-size="16" fill="#102b3f" text-anchor="start" font-weight="400">Periodic/Step4</text>
+<path d="M489 734L517 734" stroke="#9db1bf" stroke-width="4"/>
+<circle cx="510" cy="734" r="6" fill="#00756a" stroke="white" stroke-width="1.25"/>
+<text x="960" y="739" font-size="16" fill="#00756a" text-anchor="end" font-weight="700">3.862×</text>
+<text x="1078" y="739" font-size="16" fill="#102b3f" text-anchor="end" font-weight="400">12 / 12</text>
+<text x="40" y="771" font-size="16" fill="#102b3f" text-anchor="start" font-weight="400">Periodic/Step2</text>
+<path d="M499 766L525 766" stroke="#9db1bf" stroke-width="4"/>
+<circle cx="510" cy="766" r="6" fill="#00756a" stroke="white" stroke-width="1.25"/>
+<text x="960" y="771" font-size="16" fill="#00756a" text-anchor="end" font-weight="700">3.866×</text>
+<text x="1078" y="771" font-size="16" fill="#102b3f" text-anchor="end" font-weight="400">12 / 12</text>
+<text x="40" y="803" font-size="16" fill="#102b3f" text-anchor="start" font-weight="400">Dense/Alternating</text>
+<path d="M494 798L542 798" stroke="#9db1bf" stroke-width="4"/>
+<circle cx="512" cy="798" r="6" fill="#00756a" stroke="white" stroke-width="1.25"/>
+<text x="960" y="803" font-size="16" fill="#00756a" text-anchor="end" font-weight="700">3.954×</text>
+<text x="1078" y="803" font-size="16" fill="#102b3f" text-anchor="end" font-weight="400">12 / 12</text>
+<text x="40" y="835" font-size="16" fill="#102b3f" text-anchor="start" font-weight="400">Dense/Pair</text>
+<path d="M514 830L543 830" stroke="#9db1bf" stroke-width="4"/>
+<circle cx="521" cy="830" r="6" fill="#00756a" stroke="white" stroke-width="1.25"/>
+<text x="960" y="835" font-size="16" fill="#00756a" text-anchor="end" font-weight="700">4.526×</text>
+<text x="1078" y="835" font-size="16" fill="#102b3f" text-anchor="end" font-weight="400">12 / 12</text>
+<text x="40" y="867" font-size="16" fill="#102b3f" text-anchor="start" font-weight="400">Periodic/Step64</text>
+<path d="M523 862L549 862" stroke="#9db1bf" stroke-width="4"/>
+<circle cx="526" cy="862" r="6" fill="#00756a" stroke="white" stroke-width="1.25"/>
+<text x="960" y="867" font-size="16" fill="#00756a" text-anchor="end" font-weight="700">4.831×</text>
+<text x="1078" y="867" font-size="16" fill="#102b3f" text-anchor="end" font-weight="400">12 / 12</text>
+<text x="40" y="899" font-size="16" fill="#102b3f" text-anchor="start" font-weight="400">Source/65536B</text>
+<path d="M539 894L556 894" stroke="#9db1bf" stroke-width="4"/>
+<circle cx="543" cy="894" r="6" fill="#00756a" stroke="white" stroke-width="1.25"/>
+<text x="960" y="899" font-size="16" fill="#00756a" text-anchor="end" font-weight="700">6.190×</text>
+<text x="1078" y="899" font-size="16" fill="#102b3f" text-anchor="end" font-weight="400">12 / 12</text>
+<text x="40" y="931" font-size="16" fill="#102b3f" text-anchor="start" font-weight="400">Dense/LongPeriodic</text>
+<path d="M533 926L573 926" stroke="#9db1bf" stroke-width="4"/>
+<circle cx="554" cy="926" r="6" fill="#00756a" stroke="white" stroke-width="1.25"/>
+<text x="960" y="931" font-size="16" fill="#00756a" text-anchor="end" font-weight="700">7.215×</text>
+<text x="1078" y="931" font-size="16" fill="#102b3f" text-anchor="end" font-weight="400">12 / 12</text>
+<text x="40" y="963" font-size="16" fill="#102b3f" text-anchor="start" font-weight="400">Dense/LongLate</text>
+<path d="M527 958L561 958" stroke="#9db1bf" stroke-width="4"/>
+<circle cx="556" cy="958" r="6" fill="#00756a" stroke="white" stroke-width="1.25"/>
+<text x="960" y="963" font-size="16" fill="#00756a" text-anchor="end" font-weight="700">7.389×</text>
+<text x="1078" y="963" font-size="16" fill="#102b3f" text-anchor="end" font-weight="400">12 / 12</text>
+<text x="40" y="995" font-size="16" fill="#102b3f" text-anchor="start" font-weight="400">Binary/LongSmallAlphabet</text>
+<path d="M545 990L571 990" stroke="#9db1bf" stroke-width="4"/>
+<circle cx="557" cy="990" r="6" fill="#00756a" stroke="white" stroke-width="1.25"/>
+<text x="960" y="995" font-size="16" fill="#00756a" text-anchor="end" font-weight="700">7.474×</text>
+<text x="1078" y="995" font-size="16" fill="#102b3f" text-anchor="end" font-weight="400">12 / 12</text>
+<text x="40" y="1027" font-size="16" fill="#102b3f" text-anchor="start" font-weight="400">Long/Saturated</text>
+<path d="M537 1022L561 1022" stroke="#9db1bf" stroke-width="4"/>
+<circle cx="558" cy="1022" r="6" fill="#00756a" stroke="white" stroke-width="1.25"/>
+<text x="960" y="1027" font-size="16" fill="#00756a" text-anchor="end" font-weight="700">7.648×</text>
+<text x="1078" y="1027" font-size="16" fill="#102b3f" text-anchor="end" font-weight="400">12 / 12</text>
+<text x="40" y="1059" font-size="16" fill="#102b3f" text-anchor="start" font-weight="400">Periodic/Step32</text>
+<path d="M565 1054L573 1054" stroke="#9db1bf" stroke-width="4"/>
+<circle cx="570" cy="1054" r="6" fill="#00756a" stroke="white" stroke-width="1.25"/>
+<text x="960" y="1059" font-size="16" fill="#00756a" text-anchor="end" font-weight="700">9.056×</text>
+<text x="1078" y="1059" font-size="16" fill="#102b3f" text-anchor="end" font-weight="400">12 / 12</text>
+<text x="40" y="1091" font-size="16" fill="#102b3f" text-anchor="start" font-weight="400">Source/4096B</text>
+<path d="M555 1086L581 1086" stroke="#9db1bf" stroke-width="4"/>
+<circle cx="572" cy="1086" r="6" fill="#00756a" stroke="white" stroke-width="1.25"/>
+<text x="960" y="1091" font-size="16" fill="#00756a" text-anchor="end" font-weight="700">9.260×</text>
+<text x="1078" y="1091" font-size="16" fill="#102b3f" text-anchor="end" font-weight="400">12 / 12</text>
+<text x="40" y="1123" font-size="16" fill="#102b3f" text-anchor="start" font-weight="400">Text/LogLate</text>
+<path d="M573 1118L605 1118" stroke="#9db1bf" stroke-width="4"/>
+<circle cx="589" cy="1118" r="6" fill="#00756a" stroke="white" stroke-width="1.25"/>
+<text x="960" y="1123" font-size="16" fill="#00756a" text-anchor="end" font-weight="700">11.828×</text>
+<text x="1078" y="1123" font-size="16" fill="#102b3f" text-anchor="end" font-weight="400">12 / 12</text>
+<text x="40" y="1155" font-size="16" fill="#102b3f" text-anchor="start" font-weight="400">Text/LogMiss</text>
+<path d="M597 1150L615 1150" stroke="#9db1bf" stroke-width="4"/>
+<circle cx="608" cy="1150" r="6" fill="#00756a" stroke="white" stroke-width="1.25"/>
+<text x="960" y="1155" font-size="16" fill="#00756a" text-anchor="end" font-weight="700">15.512×</text>
+<text x="1078" y="1155" font-size="16" fill="#102b3f" text-anchor="end" font-weight="400">12 / 12</text>
+<text x="40" y="1187" font-size="16" fill="#102b3f" text-anchor="start" font-weight="400">Text/English</text>
+<path d="M600 1182L623 1182" stroke="#9db1bf" stroke-width="4"/>
+<circle cx="608" cy="1182" r="6" fill="#00756a" stroke="white" stroke-width="1.25"/>
+<text x="960" y="1187" font-size="16" fill="#00756a" text-anchor="end" font-weight="700">15.539×</text>
+<text x="1078" y="1187" font-size="16" fill="#102b3f" text-anchor="end" font-weight="400">12 / 12</text>
+<text x="40" y="1219" font-size="16" fill="#102b3f" text-anchor="start" font-weight="400">Text/JSON</text>
+<path d="M590 1214L619 1214" stroke="#9db1bf" stroke-width="4"/>
+<circle cx="608" cy="1214" r="6" fill="#00756a" stroke="white" stroke-width="1.25"/>
+<text x="960" y="1219" font-size="16" fill="#00756a" text-anchor="end" font-weight="700">15.540×</text>
+<text x="1078" y="1219" font-size="16" fill="#102b3f" text-anchor="end" font-weight="400">12 / 12</text>
+<text x="40" y="1251" font-size="16" fill="#102b3f" text-anchor="start" font-weight="400">Periodic/Step16</text>
+<path d="M615 1246L631 1246" stroke="#9db1bf" stroke-width="4"/>
+<circle cx="620" cy="1246" r="6" fill="#00756a" stroke="white" stroke-width="1.25"/>
+<text x="960" y="1251" font-size="16" fill="#00756a" text-anchor="end" font-weight="700">18.168×</text>
+<text x="1078" y="1251" font-size="16" fill="#102b3f" text-anchor="end" font-weight="400">12 / 12</text>
+<text x="40" y="1283" font-size="16" fill="#102b3f" text-anchor="start" font-weight="400">Long/Late</text>
+<path d="M617 1278L634 1278" stroke="#9db1bf" stroke-width="4"/>
+<circle cx="625" cy="1278" r="6" fill="#00756a" stroke="white" stroke-width="1.25"/>
+<text x="960" y="1283" font-size="16" fill="#00756a" text-anchor="end" font-weight="700">19.505×</text>
+<text x="1078" y="1283" font-size="16" fill="#102b3f" text-anchor="end" font-weight="400">12 / 12</text>
+<text x="40" y="1315" font-size="16" fill="#102b3f" text-anchor="start" font-weight="400">Long/512B</text>
+<path d="M634 1310L652 1310" stroke="#9db1bf" stroke-width="4"/>
+<circle cx="642" cy="1310" r="6" fill="#00756a" stroke="white" stroke-width="1.25"/>
+<text x="960" y="1315" font-size="16" fill="#00756a" text-anchor="end" font-weight="700">24.786×</text>
+<text x="1078" y="1315" font-size="16" fill="#102b3f" text-anchor="end" font-weight="400">12 / 12</text>
+<text x="40" y="1347" font-size="16" fill="#102b3f" text-anchor="start" font-weight="400">Long/4KiB</text>
+<path d="M625 1342L648 1342" stroke="#9db1bf" stroke-width="4"/>
+<circle cx="644" cy="1342" r="6" fill="#00756a" stroke="white" stroke-width="1.25"/>
+<text x="960" y="1347" font-size="16" fill="#00756a" text-anchor="end" font-weight="700">25.632×</text>
+<text x="1078" y="1347" font-size="16" fill="#102b3f" text-anchor="end" font-weight="400">12 / 12</text>
+<text x="40" y="1379" font-size="16" fill="#102b3f" text-anchor="start" font-weight="400">Text/UTF8</text>
+<path d="M636 1374L680 1374" stroke="#9db1bf" stroke-width="4"/>
+<circle cx="650" cy="1374" r="6" fill="#00756a" stroke="white" stroke-width="1.25"/>
+<text x="960" y="1379" font-size="16" fill="#00756a" text-anchor="end" font-weight="700">27.819×</text>
+<text x="1078" y="1379" font-size="16" fill="#102b3f" text-anchor="end" font-weight="400">12 / 12</text>
+<text x="40" y="1411" font-size="16" fill="#102b3f" text-anchor="start" font-weight="400">Periodic/Step8</text>
+<path d="M663 1406L671 1406" stroke="#9db1bf" stroke-width="4"/>
+<circle cx="668" cy="1406" r="6" fill="#00756a" stroke="white" stroke-width="1.25"/>
+<text x="960" y="1411" font-size="16" fill="#00756a" text-anchor="end" font-weight="700">35.990×</text>
+<text x="1078" y="1411" font-size="16" fill="#102b3f" text-anchor="end" font-weight="400">12 / 12</text>
+<text x="40" y="1443" font-size="16" fill="#102b3f" text-anchor="start" font-weight="400">Dense/Similar</text>
+<path d="M662 1438L701 1438" stroke="#9db1bf" stroke-width="4"/>
+<circle cx="669" cy="1438" r="6" fill="#00756a" stroke="white" stroke-width="1.25"/>
+<text x="960" y="1443" font-size="16" fill="#00756a" text-anchor="end" font-weight="700">36.382×</text>
+<text x="1078" y="1443" font-size="16" fill="#102b3f" text-anchor="end" font-weight="400">12 / 12</text>
+<text x="40" y="1475" font-size="16" fill="#102b3f" text-anchor="start" font-weight="400">Dense/InnerDiff</text>
+<path d="M667 1470L696 1470" stroke="#9db1bf" stroke-width="4"/>
+<circle cx="687" cy="1470" r="6" fill="#00756a" stroke="white" stroke-width="1.25"/>
+<text x="960" y="1475" font-size="16" fill="#00756a" text-anchor="end" font-weight="700">47.314×</text>
+<text x="1078" y="1475" font-size="16" fill="#102b3f" text-anchor="end" font-weight="400">12 / 12</text>
+<text x="40" y="1507" font-size="16" fill="#102b3f" text-anchor="start" font-weight="400">Dense/LastDiff</text>
+<path d="M691 1502L701 1502" stroke="#9db1bf" stroke-width="4"/>
+<circle cx="696" cy="1502" r="6" fill="#00756a" stroke="white" stroke-width="1.25"/>
+<text x="960" y="1507" font-size="16" fill="#00756a" text-anchor="end" font-weight="700">53.840×</text>
+<text x="1078" y="1507" font-size="16" fill="#102b3f" text-anchor="end" font-weight="400">12 / 12</text>
+<text x="40" y="1539" font-size="16" fill="#102b3f" text-anchor="start" font-weight="400">Long/Periodic</text>
+<path d="M660 1534L720 1534" stroke="#9db1bf" stroke-width="4"/>
+<circle cx="702" cy="1534" r="6" fill="#00756a" stroke="white" stroke-width="1.25"/>
+<text x="960" y="1539" font-size="16" fill="#00756a" text-anchor="end" font-weight="700">58.012×</text>
+<text x="1078" y="1539" font-size="16" fill="#102b3f" text-anchor="end" font-weight="400">12 / 12</text>
+<text x="40" y="1571" font-size="16" fill="#102b3f" text-anchor="start" font-weight="400">Dense/Overlap</text>
+<path d="M690 1566L749 1566" stroke="#9db1bf" stroke-width="4"/>
+<circle cx="739" cy="1566" r="6" fill="#00756a" stroke="white" stroke-width="1.25"/>
+<text x="960" y="1571" font-size="16" fill="#00756a" text-anchor="end" font-weight="700">97.637×</text>
+<text x="1078" y="1571" font-size="16" fill="#102b3f" text-anchor="end" font-weight="400">12 / 12</text>
+<text x="40" y="1603" font-size="16" fill="#102b3f" text-anchor="start" font-weight="400">Long/ASCII</text>
+<path d="M761 1598L814 1598" stroke="#9db1bf" stroke-width="4"/>
+<circle cx="775" cy="1598" r="6" fill="#00756a" stroke="white" stroke-width="1.25"/>
+<text x="960" y="1603" font-size="16" fill="#00756a" text-anchor="end" font-weight="700">164.073×</text>
+<text x="1078" y="1603" font-size="16" fill="#102b3f" text-anchor="end" font-weight="400">12 / 12</text>
+<rect x="28" y="1641" width="1064" height="36" rx="4" fill="#eff4f7"/>
+<text x="40" y="1665" font-size="15" fill="#285aa4" text-anchor="start" font-weight="700">ADDITIONAL 8</text>
+<text x="960" y="1665" font-size="14" fill="#486174" text-anchor="end" font-weight="700">SPEEDUP</text>
+<text x="1078" y="1665" font-size="14" fill="#486174" text-anchor="end" font-weight="700">WINS</text>
+<text x="316" y="1665" font-size="13" fill="#486174" text-anchor="middle" font-weight="400">0.25×</text>
+<path d="M316 1677L316 1933" stroke="#dbe5ea" stroke-width="1"/>
+<text x="365" y="1665" font-size="13" fill="#486174" text-anchor="middle" font-weight="400">0.5×</text>
+<path d="M365 1677L365 1933" stroke="#dbe5ea" stroke-width="1"/>
+<text x="414" y="1665" font-size="13" fill="#486174" text-anchor="middle" font-weight="400">1×</text>
+<path d="M414 1677L414 1933" stroke="#102b3f" stroke-width="2"/>
+<text x="463" y="1665" font-size="13" fill="#486174" text-anchor="middle" font-weight="400">2×</text>
+<path d="M463 1677L463 1933" stroke="#dbe5ea" stroke-width="1"/>
+<text x="512" y="1665" font-size="13" fill="#486174" text-anchor="middle" font-weight="400">4×</text>
+<path d="M512 1677L512 1933" stroke="#dbe5ea" stroke-width="1"/>
+<text x="561" y="1665" font-size="13" fill="#486174" text-anchor="middle" font-weight="400">8×</text>
+<path d="M561 1677L561 1933" stroke="#dbe5ea" stroke-width="1"/>
+<text x="611" y="1665" font-size="13" fill="#486174" text-anchor="middle" font-weight="400">16×</text>
+<path d="M611 1677L611 1933" stroke="#dbe5ea" stroke-width="1"/>
+<text x="660" y="1665" font-size="13" fill="#486174" text-anchor="middle" font-weight="400">32×</text>
+<path d="M660 1677L660 1933" stroke="#dbe5ea" stroke-width="1"/>
+<text x="709" y="1665" font-size="13" fill="#486174" text-anchor="middle" font-weight="400">64×</text>
+<path d="M709 1677L709 1933" stroke="#dbe5ea" stroke-width="1"/>
+<text x="758" y="1665" font-size="13" fill="#486174" text-anchor="middle" font-weight="400">128×</text>
+<path d="M758 1677L758 1933" stroke="#dbe5ea" stroke-width="1"/>
+<text x="807" y="1665" font-size="13" fill="#486174" text-anchor="middle" font-weight="400">256×</text>
+<path d="M807 1677L807 1933" stroke="#dbe5ea" stroke-width="1"/>
+<text x="856" y="1665" font-size="13" fill="#486174" text-anchor="middle" font-weight="400">512×</text>
+<path d="M856 1677L856 1933" stroke="#dbe5ea" stroke-width="1"/>
+<text x="40" y="1698" font-size="16" fill="#102b3f" text-anchor="start" font-weight="400">Long/Prefix</text>
+<path d="M360 1693L428 1693" stroke="#9db1bf" stroke-width="4"/>
+<circle cx="423" cy="1693" r="6" fill="#285aa4" stroke="white" stroke-width="1.25"/>
+<text x="960" y="1698" font-size="16" fill="#285aa4" text-anchor="end" font-weight="700">1.135×</text>
+<text x="1078" y="1698" font-size="16" fill="#102b3f" text-anchor="end" font-weight="400">11 / 12</text>
+<text x="40" y="1730" font-size="16" fill="#102b3f" text-anchor="start" font-weight="400">Long/Copy</text>
+<path d="M416 1725L438 1725" stroke="#9db1bf" stroke-width="4"/>
+<circle cx="425" cy="1725" r="6" fill="#285aa4" stroke="white" stroke-width="1.25"/>
+<text x="960" y="1730" font-size="16" fill="#285aa4" text-anchor="end" font-weight="700">1.172×</text>
+<text x="1078" y="1730" font-size="16" fill="#102b3f" text-anchor="end" font-weight="400">12 / 12</text>
+<text x="40" y="1762" font-size="16" fill="#102b3f" text-anchor="start" font-weight="400">Short/Small</text>
+<path d="M407 1757L431 1757" stroke="#9db1bf" stroke-width="4"/>
+<circle cx="429" cy="1757" r="6" fill="#285aa4" stroke="white" stroke-width="1.25"/>
+<text x="960" y="1762" font-size="16" fill="#285aa4" text-anchor="end" font-weight="700">1.231×</text>
+<text x="1078" y="1762" font-size="16" fill="#102b3f" text-anchor="end" font-weight="400">9 / 12</text>
+<text x="40" y="1794" font-size="16" fill="#102b3f" text-anchor="start" font-weight="400">Short/ManyStarts</text>
+<path d="M461 1789L492 1789" stroke="#9db1bf" stroke-width="4"/>
+<circle cx="470" cy="1789" r="6" fill="#285aa4" stroke="white" stroke-width="1.25"/>
+<text x="960" y="1794" font-size="16" fill="#285aa4" text-anchor="end" font-weight="700">2.204×</text>
+<text x="1078" y="1794" font-size="16" fill="#102b3f" text-anchor="end" font-weight="400">12 / 12</text>
+<text x="40" y="1826" font-size="16" fill="#102b3f" text-anchor="start" font-weight="400">Short/Dense</text>
+<path d="M481 1821L490 1821" stroke="#9db1bf" stroke-width="4"/>
+<circle cx="484" cy="1821" r="6" fill="#285aa4" stroke="white" stroke-width="1.25"/>
+<text x="960" y="1826" font-size="16" fill="#285aa4" text-anchor="end" font-weight="700">2.687×</text>
+<text x="1078" y="1826" font-size="16" fill="#102b3f" text-anchor="end" font-weight="400">12 / 12</text>
+<text x="40" y="1858" font-size="16" fill="#102b3f" text-anchor="start" font-weight="400">Dense/Late</text>
+<path d="M500 1853L524 1853" stroke="#9db1bf" stroke-width="4"/>
+<circle cx="520" cy="1853" r="6" fill="#285aa4" stroke="white" stroke-width="1.25"/>
+<text x="960" y="1858" font-size="16" fill="#285aa4" text-anchor="end" font-weight="700">4.454×</text>
+<text x="1078" y="1858" font-size="16" fill="#102b3f" text-anchor="end" font-weight="400">12 / 12</text>
+<text x="40" y="1890" font-size="16" fill="#102b3f" text-anchor="start" font-weight="400">Short/Last</text>
+<path d="M503 1885L534 1885" stroke="#9db1bf" stroke-width="4"/>
+<circle cx="530" cy="1885" r="6" fill="#285aa4" stroke="white" stroke-width="1.25"/>
+<text x="960" y="1890" font-size="16" fill="#285aa4" text-anchor="end" font-weight="700">5.113×</text>
+<text x="1078" y="1890" font-size="16" fill="#102b3f" text-anchor="end" font-weight="400">12 / 12</text>
+<text x="40" y="1922" font-size="16" fill="#102b3f" text-anchor="start" font-weight="400">Long/Miss</text>
+<path d="M669 1917L740 1917" stroke="#9db1bf" stroke-width="4"/>
+<circle cx="708" cy="1917" r="6" fill="#285aa4" stroke="white" stroke-width="1.25"/>
+<text x="960" y="1922" font-size="16" fill="#285aa4" text-anchor="end" font-weight="700">63.420×</text>
+<text x="1078" y="1922" font-size="16" fill="#102b3f" text-anchor="end" font-weight="400">12 / 12</text>
+<text x="40" y="1968" font-size="15" fill="#486174" text-anchor="start" font-weight="400">A win means a lower ns/op in that round. Each range extends from the smallest to the largest paired speedup.</text>
+</g></svg>

@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="680" viewBox="0 0 1120 680" role="img" aria-labelledby="title desc">
+<title id="title">Pareto test across 53 search workloads</title><desc id="desc">Each axis shows the smallest speedup in a set. Above 1× on both axes, every case is faster.</desc>
+<rect width="1120" height="680" fill="#ffffff"/><g font-family="Arial, Helvetica, sans-serif">
+<text x="40" y="36" font-size="14" fill="#00756a" text-anchor="start" font-weight="700">FASTSTD   /   STRINGS.INDEX</text>
+<text x="40" y="78" font-size="31" fill="#102b3f" text-anchor="start" font-weight="700">Pareto test across 53 search workloads</text>
+<text x="40" y="109" font-size="17" fill="#486174" text-anchor="start" font-weight="400">Each axis shows the smallest speedup in a set. Above 1× on both axes, every case is faster.</text>
+<rect x="507" y="160" width="133" height="97" fill="#c6f3e4"/>
+<path d="M108 160L108 548" stroke="#dbe5ea" stroke-width="1"/>
+<path d="M108 548L640 548" stroke="#dbe5ea" stroke-width="1"/>
+<text x="108" y="573" font-size="15" fill="#486174" text-anchor="middle" font-weight="400">0.4×</text>
+<text x="94" y="553" font-size="15" fill="#486174" text-anchor="end" font-weight="400">0.4×</text>
+<path d="M241 160L241 548" stroke="#dbe5ea" stroke-width="1"/>
+<path d="M108 451L640 451" stroke="#dbe5ea" stroke-width="1"/>
+<text x="241" y="573" font-size="15" fill="#486174" text-anchor="middle" font-weight="400">0.6×</text>
+<text x="94" y="456" font-size="15" fill="#486174" text-anchor="end" font-weight="400">0.6×</text>
+<path d="M374 160L374 548" stroke="#dbe5ea" stroke-width="1"/>
+<path d="M108 354L640 354" stroke="#dbe5ea" stroke-width="1"/>
+<text x="374" y="573" font-size="15" fill="#486174" text-anchor="middle" font-weight="400">0.8×</text>
+<text x="94" y="359" font-size="15" fill="#486174" text-anchor="end" font-weight="400">0.8×</text>
+<path d="M507 160L507 548" stroke="#dbe5ea" stroke-width="1"/>
+<path d="M108 257L640 257" stroke="#dbe5ea" stroke-width="1"/>
+<text x="507" y="573" font-size="15" fill="#486174" text-anchor="middle" font-weight="400">1×</text>
+<text x="94" y="262" font-size="15" fill="#486174" text-anchor="end" font-weight="400">1×</text>
+<path d="M640 160L640 548" stroke="#dbe5ea" stroke-width="1"/>
+<path d="M108 160L640 160" stroke="#dbe5ea" stroke-width="1"/>
+<text x="640" y="573" font-size="15" fill="#486174" text-anchor="middle" font-weight="400">1.2×</text>
+<text x="94" y="165" font-size="15" fill="#486174" text-anchor="end" font-weight="400">1.2×</text>
+<path d="M507 160L507 548" stroke="#486174" stroke-width="2"/>
+<path d="M108 257L640 257" stroke="#486174" stroke-width="2"/>
+<text x="374" y="605" font-size="16" fill="#102b3f" text-anchor="middle" font-weight="700">Original 45  ·  minimum speedup</text>
+<g transform="translate(36 354) rotate(-90)">
+<text x="0" y="0" font-size="16" fill="#102b3f" text-anchor="middle" font-weight="700">Additional 8  ·  minimum speedup</text>
+</g>
+<circle cx="381" cy="180" r="6" fill="#ffffff" fill-opacity=".75" stroke="#72899a" stroke-width="2"><title>Round 1: 0.810×, 1.159×</title></circle>
+<circle cx="550" cy="274" r="6" fill="#ffffff" fill-opacity=".75" stroke="#72899a" stroke-width="2"><title>Round 2: 1.064×, 0.965×</title></circle>
+<circle cx="146" cy="182" r="6" fill="#ffffff" fill-opacity=".75" stroke="#72899a" stroke-width="2"><title>Round 3: 0.458×, 1.154×</title></circle>
+<circle cx="525" cy="301" r="6" fill="#ffffff" fill-opacity=".75" stroke="#72899a" stroke-width="2"><title>Round 4: 1.026×, 0.908×</title></circle>
+<circle cx="380" cy="191" r="6" fill="#ffffff" fill-opacity=".75" stroke="#72899a" stroke-width="2"><title>Round 5: 0.809×, 1.136×</title></circle>
+<circle cx="597" cy="205" r="6" fill="#ffffff" fill-opacity=".75" stroke="#72899a" stroke-width="2"><title>Round 6: 1.136×, 1.106×</title></circle>
+<circle cx="587" cy="515" r="6" fill="#ffffff" fill-opacity=".75" stroke="#72899a" stroke-width="2"><title>Round 7: 1.120×, 0.469×</title></circle>
+<circle cx="498" cy="182" r="6" fill="#ffffff" fill-opacity=".75" stroke="#72899a" stroke-width="2"><title>Round 8: 0.986×, 1.155×</title></circle>
+<circle cx="226" cy="203" r="6" fill="#ffffff" fill-opacity=".75" stroke="#72899a" stroke-width="2"><title>Round 9: 0.578×, 1.111×</title></circle>
+<circle cx="504" cy="208" r="6" fill="#ffffff" fill-opacity=".75" stroke="#72899a" stroke-width="2"><title>Round 10: 0.996×, 1.101×</title></circle>
+<circle cx="351" cy="211" r="6" fill="#ffffff" fill-opacity=".75" stroke="#72899a" stroke-width="2"><title>Round 11: 0.765×, 1.095×</title></circle>
+<circle cx="267" cy="288" r="6" fill="#ffffff" fill-opacity=".75" stroke="#72899a" stroke-width="2"><title>Round 12: 0.639×, 0.936×</title></circle>
+<rect x="500" y="250" width="14" height="14" fill="#102b3f" stroke="white" stroke-width="2"/>
+<path d="M537 179 l12 12 -12 12 -12 -12Z" fill="#00756a" stroke="white" stroke-width="2"/>
+<path d="M685 150L685 596" stroke="#dbe5ea" stroke-width="1"/>
+<text x="725" y="178" font-size="15" fill="#486174" text-anchor="start" font-weight="700">FASTER MEDIANS</text>
+<text x="725" y="237" font-size="48" fill="#102b3f" text-anchor="start" font-weight="700">53 / 53</text>
+<text x="725" y="270" font-size="19" fill="#00756a" text-anchor="start" font-weight="700">6.03× geometric mean</text>
+<path d="M725 300L1074 300" stroke="#dbe5ea" stroke-width="1"/>
+<text x="725" y="337" font-size="15" fill="#486174" text-anchor="start" font-weight="700">SMALLEST SPEEDUPS</text>
+<text x="725" y="379" font-size="19" fill="#102b3f" text-anchor="start" font-weight="400">Short/URL</text>
+<text x="1074" y="379" font-size="20" fill="#00756a" text-anchor="end" font-weight="700">1.045×</text>
+<text x="725" y="418" font-size="19" fill="#102b3f" text-anchor="start" font-weight="400">Long/Prefix</text>
+<text x="1074" y="418" font-size="20" fill="#00756a" text-anchor="end" font-weight="700">1.135×</text>
+<path d="M725 450L1074 450" stroke="#dbe5ea" stroke-width="1"/>
+<text x="725" y="484" font-size="15" fill="#486174" text-anchor="start" font-weight="700">ALL 53 FASTER IN THE SAME ROUND</text>
+<text x="725" y="532" font-size="34" fill="#102b3f" text-anchor="start" font-weight="700">1 / 12 rounds</text>
+<text x="725" y="574" font-size="16" fill="#486174" text-anchor="start" font-weight="400">Both implementations: 0 allocs/op</text>
+<path d="M53 637 l9 9 -9 9 -9 -9Z" fill="#00756a"/><rect x="323" y="640" width="12" height="12" fill="#102b3f"/><circle cx="540" cy="646" r="6" fill="white" stroke="#72899a" stroke-width="2"/>
+<text x="72" y="652" font-size="16" fill="#102b3f" text-anchor="start" font-weight="400">faststd, ratios of medians</text>
+<text x="346" y="652" font-size="16" fill="#102b3f" text-anchor="start" font-weight="400">Go strings.Index</text>
+<text x="558" y="652" font-size="16" fill="#102b3f" text-anchor="start" font-weight="400">Individual round</text>
+<rect x="768" y="637" width="18" height="18" fill="#c6f3e4"/>
+<text x="799" y="652" font-size="16" fill="#102b3f" text-anchor="start" font-weight="400">Both sets above 1×</text>
+</g></svg>

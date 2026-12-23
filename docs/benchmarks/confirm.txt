@@ -1,0 +1,204 @@
+goos: windows
+goarch: amd64
+pkg: github.com/bobbyz3g/faststd/strings
+cpu: 13th Gen Intel(R) Core(TM) i5-13420H
+BenchmarkIndex/Short/URL/Std     	54245460	         6.429 ns/op	       0 B/op	       0 allocs/op
+BenchmarkIndex/Short/URL/Fast    	77188618	         4.901 ns/op	       0 B/op	       0 allocs/op
+BenchmarkIndex/Early/First/Std   	86767894	         4.791 ns/op	       0 B/op	       0 allocs/op
+BenchmarkIndex/Early/First/Fast  	100000000	         3.386 ns/op	       0 B/op	       0 allocs/op
+BenchmarkIndex/Early/Byte/Std    	78404041	         3.925 ns/op	       0 B/op	       0 allocs/op
+BenchmarkIndex/Early/Byte/Fast   	90230085	         3.659 ns/op	       0 B/op	       0 allocs/op
+BenchmarkIndex/Long/EarlyShared/Std         	16486718	        21.15 ns/op	       0 B/op	       0 allocs/op
+BenchmarkIndex/Long/EarlyShared/Fast        	19280618	        17.20 ns/op	       0 B/op	       0 allocs/op
+BenchmarkExtra/Short/Small/Std              	63766472	         5.113 ns/op	       0 B/op	       0 allocs/op
+BenchmarkExtra/Short/Small/Fast             	86896930	         4.265 ns/op	       0 B/op	       0 allocs/op
+BenchmarkExtra/Long/Prefix/Std              	18734192	        19.21 ns/op	       0 B/op	       0 allocs/op
+BenchmarkExtra/Long/Prefix/Fast             	22400179	        16.79 ns/op	       0 B/op	       0 allocs/op
+PASS
+goos: windows
+goarch: amd64
+pkg: github.com/bobbyz3g/faststd/strings
+cpu: 13th Gen Intel(R) Core(TM) i5-13420H
+BenchmarkIndex/Short/URL/Fast    	78726381	         8.003 ns/op	       0 B/op	       0 allocs/op
+BenchmarkIndex/Short/URL/Std     	60146355	         6.374 ns/op	       0 B/op	       0 allocs/op
+BenchmarkIndex/Early/First/Fast  	100000000	         3.192 ns/op	       0 B/op	       0 allocs/op
+BenchmarkIndex/Early/First/Std   	68054216	         4.490 ns/op	       0 B/op	       0 allocs/op
+BenchmarkIndex/Early/Byte/Fast   	104795896	         3.427 ns/op	       0 B/op	       0 allocs/op
+BenchmarkIndex/Early/Byte/Std    	83943477	         3.862 ns/op	       0 B/op	       0 allocs/op
+BenchmarkIndex/Long/EarlyShared/Fast         	22450748	        16.63 ns/op	       0 B/op	       0 allocs/op
+BenchmarkIndex/Long/EarlyShared/Std          	16363561	        19.09 ns/op	       0 B/op	       0 allocs/op
+BenchmarkExtra/Short/Small/Fast              	95011875	         4.171 ns/op	       0 B/op	       0 allocs/op
+BenchmarkExtra/Short/Small/Std               	68701977	         5.203 ns/op	       0 B/op	       0 allocs/op
+BenchmarkExtra/Long/Prefix/Fast              	21794274	        16.47 ns/op	       0 B/op	       0 allocs/op
+BenchmarkExtra/Long/Prefix/Std               	18657585	        18.80 ns/op	       0 B/op	       0 allocs/op
+PASS
+goos: windows
+goarch: amd64
+pkg: github.com/bobbyz3g/faststd/strings
+cpu: 13th Gen Intel(R) Core(TM) i5-13420H
+BenchmarkIndex/Short/URL/Std     	63365778	         7.884 ns/op	       0 B/op	       0 allocs/op
+BenchmarkIndex/Short/URL/Fast    	84328881	         6.078 ns/op	       0 B/op	       0 allocs/op
+BenchmarkIndex/Early/First/Std   	84289276	         4.274 ns/op	       0 B/op	       0 allocs/op
+BenchmarkIndex/Early/First/Fast  	115473602	         3.136 ns/op	       0 B/op	       0 allocs/op
+BenchmarkIndex/Early/Byte/Std    	95750277	         3.747 ns/op	       0 B/op	       0 allocs/op
+BenchmarkIndex/Early/Byte/Fast   	100000000	         3.846 ns/op	       0 B/op	       0 allocs/op
+BenchmarkIndex/Long/EarlyShared/Std         	20219038	        18.79 ns/op	       0 B/op	       0 allocs/op
+BenchmarkIndex/Long/EarlyShared/Fast        	22245153	        16.39 ns/op	       0 B/op	       0 allocs/op
+BenchmarkExtra/Short/Small/Std              	75405302	         5.002 ns/op	       0 B/op	       0 allocs/op
+BenchmarkExtra/Short/Small/Fast             	97666846	         4.051 ns/op	       0 B/op	       0 allocs/op
+BenchmarkExtra/Long/Prefix/Std              	19804921	        18.81 ns/op	       0 B/op	       0 allocs/op
+BenchmarkExtra/Long/Prefix/Fast             	22475276	        16.10 ns/op	       0 B/op	       0 allocs/op
+PASS
+goos: windows
+goarch: amd64
+pkg: github.com/bobbyz3g/faststd/strings
+cpu: 13th Gen Intel(R) Core(TM) i5-13420H
+BenchmarkIndex/Short/URL/Fast    	72048992	         5.548 ns/op	       0 B/op	       0 allocs/op
+BenchmarkIndex/Short/URL/Std     	60321308	         6.033 ns/op	       0 B/op	       0 allocs/op
+BenchmarkIndex/Early/First/Fast  	118701475	         3.038 ns/op	       0 B/op	       0 allocs/op
+BenchmarkIndex/Early/First/Std   	95447676	         4.140 ns/op	       0 B/op	       0 allocs/op
+BenchmarkIndex/Early/Byte/Fast   	100000000	         3.400 ns/op	       0 B/op	       0 allocs/op
+BenchmarkIndex/Early/Byte/Std    	100000000	         3.714 ns/op	       0 B/op	       0 allocs/op
+BenchmarkIndex/Long/EarlyShared/Fast         	22752553	        15.98 ns/op	       0 B/op	       0 allocs/op
+BenchmarkIndex/Long/EarlyShared/Std          	17087526	        19.41 ns/op	       0 B/op	       0 allocs/op
+BenchmarkExtra/Short/Small/Fast              	99195414	         4.019 ns/op	       0 B/op	       0 allocs/op
+BenchmarkExtra/Short/Small/Std               	73392998	         4.857 ns/op	       0 B/op	       0 allocs/op
+BenchmarkExtra/Long/Prefix/Fast              	22578459	        16.03 ns/op	       0 B/op	       0 allocs/op
+BenchmarkExtra/Long/Prefix/Std               	19183016	        18.19 ns/op	       0 B/op	       0 allocs/op
+PASS
+goos: windows
+goarch: amd64
+pkg: github.com/bobbyz3g/faststd/strings
+cpu: 13th Gen Intel(R) Core(TM) i5-13420H
+BenchmarkIndex/Short/URL/Std     	53869634	         8.101 ns/op	       0 B/op	       0 allocs/op
+BenchmarkIndex/Short/URL/Fast    	86628004	         4.565 ns/op	       0 B/op	       0 allocs/op
+BenchmarkIndex/Early/First/Std   	86415076	         4.170 ns/op	       0 B/op	       0 allocs/op
+BenchmarkIndex/Early/First/Fast  	100000000	         3.028 ns/op	       0 B/op	       0 allocs/op
+BenchmarkIndex/Early/Byte/Std    	99037833	         3.634 ns/op	       0 B/op	       0 allocs/op
+BenchmarkIndex/Early/Byte/Fast   	100000000	         3.328 ns/op	       0 B/op	       0 allocs/op
+BenchmarkIndex/Long/EarlyShared/Std         	19935320	        18.27 ns/op	       0 B/op	       0 allocs/op
+BenchmarkIndex/Long/EarlyShared/Fast        	22079386	        15.99 ns/op	       0 B/op	       0 allocs/op
+BenchmarkExtra/Short/Small/Std              	75934948	         4.794 ns/op	       0 B/op	       0 allocs/op
+BenchmarkExtra/Short/Small/Fast             	75326414	         4.090 ns/op	       0 B/op	       0 allocs/op
+BenchmarkExtra/Long/Prefix/Std              	20468733	        18.00 ns/op	       0 B/op	       0 allocs/op
+BenchmarkExtra/Long/Prefix/Fast             	22422920	        16.56 ns/op	       0 B/op	       0 allocs/op
+PASS
+goos: windows
+goarch: amd64
+pkg: github.com/bobbyz3g/faststd/strings
+cpu: 13th Gen Intel(R) Core(TM) i5-13420H
+BenchmarkIndex/Short/URL/Fast    	79994666	         5.438 ns/op	       0 B/op	       0 allocs/op
+BenchmarkIndex/Short/URL/Std     	62952470	         6.051 ns/op	       0 B/op	       0 allocs/op
+BenchmarkIndex/Early/First/Fast  	100000000	         3.319 ns/op	       0 B/op	       0 allocs/op
+BenchmarkIndex/Early/First/Std   	82131775	         4.896 ns/op	       0 B/op	       0 allocs/op
+BenchmarkIndex/Early/Byte/Fast   	100000000	         3.565 ns/op	       0 B/op	       0 allocs/op
+BenchmarkIndex/Early/Byte/Std    	95974406	         3.655 ns/op	       0 B/op	       0 allocs/op
+BenchmarkIndex/Long/EarlyShared/Fast         	22779907	        15.96 ns/op	       0 B/op	       0 allocs/op
+BenchmarkIndex/Long/EarlyShared/Std          	19558520	        19.87 ns/op	       0 B/op	       0 allocs/op
+BenchmarkExtra/Short/Small/Fast              	94919186	         4.148 ns/op	       0 B/op	       0 allocs/op
+BenchmarkExtra/Short/Small/Std               	74228334	         4.879 ns/op	       0 B/op	       0 allocs/op
+BenchmarkExtra/Long/Prefix/Fast              	23086689	        16.03 ns/op	       0 B/op	       0 allocs/op
+BenchmarkExtra/Long/Prefix/Std               	19920428	        18.00 ns/op	       0 B/op	       0 allocs/op
+PASS
+goos: windows
+goarch: amd64
+pkg: github.com/bobbyz3g/faststd/strings
+cpu: 13th Gen Intel(R) Core(TM) i5-13420H
+BenchmarkIndex/Short/URL/Std     	56110599	         5.851 ns/op	       0 B/op	       0 allocs/op
+BenchmarkIndex/Short/URL/Fast    	86335075	         4.522 ns/op	       0 B/op	       0 allocs/op
+BenchmarkIndex/Early/First/Std   	82406262	         4.131 ns/op	       0 B/op	       0 allocs/op
+BenchmarkIndex/Early/First/Fast  	100000000	         3.028 ns/op	       0 B/op	       0 allocs/op
+BenchmarkIndex/Early/Byte/Std    	100000000	         3.593 ns/op	       0 B/op	       0 allocs/op
+BenchmarkIndex/Early/Byte/Fast   	100000000	         3.882 ns/op	       0 B/op	       0 allocs/op
+BenchmarkIndex/Long/EarlyShared/Std         	17786974	        19.59 ns/op	       0 B/op	       0 allocs/op
+BenchmarkIndex/Long/EarlyShared/Fast        	22468543	        16.58 ns/op	       0 B/op	       0 allocs/op
+BenchmarkExtra/Short/Small/Std              	71747448	         4.858 ns/op	       0 B/op	       0 allocs/op
+BenchmarkExtra/Short/Small/Fast             	82201164	         3.908 ns/op	       0 B/op	       0 allocs/op
+BenchmarkExtra/Long/Prefix/Std              	20595554	        18.15 ns/op	       0 B/op	       0 allocs/op
+BenchmarkExtra/Long/Prefix/Fast             	23186016	        16.67 ns/op	       0 B/op	       0 allocs/op
+PASS
+goos: windows
+goarch: amd64
+pkg: github.com/bobbyz3g/faststd/strings
+cpu: 13th Gen Intel(R) Core(TM) i5-13420H
+BenchmarkIndex/Short/URL/Fast    	84208556	         4.652 ns/op	       0 B/op	       0 allocs/op
+BenchmarkIndex/Short/URL/Std     	64160829	         5.870 ns/op	       0 B/op	       0 allocs/op
+BenchmarkIndex/Early/First/Fast  	120761440	         2.977 ns/op	       0 B/op	       0 allocs/op
+BenchmarkIndex/Early/First/Std   	93528356	         4.095 ns/op	       0 B/op	       0 allocs/op
+BenchmarkIndex/Early/Byte/Fast   	100000000	         3.324 ns/op	       0 B/op	       0 allocs/op
+BenchmarkIndex/Early/Byte/Std    	100000000	         3.584 ns/op	       0 B/op	       0 allocs/op
+BenchmarkIndex/Long/EarlyShared/Fast         	23589386	        15.84 ns/op	       0 B/op	       0 allocs/op
+BenchmarkIndex/Long/EarlyShared/Std          	19882472	        18.07 ns/op	       0 B/op	       0 allocs/op
+BenchmarkExtra/Short/Small/Fast              	97555687	         3.933 ns/op	       0 B/op	       0 allocs/op
+BenchmarkExtra/Short/Small/Std               	78992407	         4.804 ns/op	       0 B/op	       0 allocs/op
+BenchmarkExtra/Long/Prefix/Fast              	22470226	        15.81 ns/op	       0 B/op	       0 allocs/op
+BenchmarkExtra/Long/Prefix/Std               	19643149	        18.17 ns/op	       0 B/op	       0 allocs/op
+PASS
+goos: windows
+goarch: amd64
+pkg: github.com/bobbyz3g/faststd/strings
+cpu: 13th Gen Intel(R) Core(TM) i5-13420H
+BenchmarkIndex/Short/URL/Std     	57288350	         6.519 ns/op	       0 B/op	       0 allocs/op
+BenchmarkIndex/Short/URL/Fast    	84536808	         4.484 ns/op	       0 B/op	       0 allocs/op
+BenchmarkIndex/Early/First/Std   	91722081	         4.057 ns/op	       0 B/op	       0 allocs/op
+BenchmarkIndex/Early/First/Fast  	100000000	         3.084 ns/op	       0 B/op	       0 allocs/op
+BenchmarkIndex/Early/Byte/Std    	100000000	         3.616 ns/op	       0 B/op	       0 allocs/op
+BenchmarkIndex/Early/Byte/Fast   	100000000	         3.335 ns/op	       0 B/op	       0 allocs/op
+BenchmarkIndex/Long/EarlyShared/Std         	20470596	        17.58 ns/op	       0 B/op	       0 allocs/op
+BenchmarkIndex/Long/EarlyShared/Fast        	22807039	        15.74 ns/op	       0 B/op	       0 allocs/op
+BenchmarkExtra/Short/Small/Std              	78077556	         4.738 ns/op	       0 B/op	       0 allocs/op
+BenchmarkExtra/Short/Small/Fast             	95503382	         3.851 ns/op	       0 B/op	       0 allocs/op
+BenchmarkExtra/Long/Prefix/Std              	20916490	        17.60 ns/op	       0 B/op	       0 allocs/op
+BenchmarkExtra/Long/Prefix/Fast             	22905571	        15.80 ns/op	       0 B/op	       0 allocs/op
+PASS
+goos: windows
+goarch: amd64
+pkg: github.com/bobbyz3g/faststd/strings
+cpu: 13th Gen Intel(R) Core(TM) i5-13420H
+BenchmarkIndex/Short/URL/Fast    	80217477	         4.642 ns/op	       0 B/op	       0 allocs/op
+BenchmarkIndex/Short/URL/Std     	58157379	         5.794 ns/op	       0 B/op	       0 allocs/op
+BenchmarkIndex/Early/First/Fast  	100000000	         3.026 ns/op	       0 B/op	       0 allocs/op
+BenchmarkIndex/Early/First/Std   	94002140	         4.061 ns/op	       0 B/op	       0 allocs/op
+BenchmarkIndex/Early/Byte/Fast   	100000000	         3.256 ns/op	       0 B/op	       0 allocs/op
+BenchmarkIndex/Early/Byte/Std    	86636343	         3.571 ns/op	       0 B/op	       0 allocs/op
+BenchmarkIndex/Long/EarlyShared/Fast         	23827488	        15.85 ns/op	       0 B/op	       0 allocs/op
+BenchmarkIndex/Long/EarlyShared/Std          	19863822	        17.86 ns/op	       0 B/op	       0 allocs/op
+BenchmarkExtra/Short/Small/Fast              	99783801	         3.965 ns/op	       0 B/op	       0 allocs/op
+BenchmarkExtra/Short/Small/Std               	78828088	         4.738 ns/op	       0 B/op	       0 allocs/op
+BenchmarkExtra/Long/Prefix/Fast              	23299160	        15.92 ns/op	       0 B/op	       0 allocs/op
+BenchmarkExtra/Long/Prefix/Std               	18092179	        18.14 ns/op	       0 B/op	       0 allocs/op
+PASS
+goos: windows
+goarch: amd64
+pkg: github.com/bobbyz3g/faststd/strings
+cpu: 13th Gen Intel(R) Core(TM) i5-13420H
+BenchmarkIndex/Short/URL/Std     	57243714	         6.256 ns/op	       0 B/op	       0 allocs/op
+BenchmarkIndex/Short/URL/Fast    	88103570	         4.476 ns/op	       0 B/op	       0 allocs/op
+BenchmarkIndex/Early/First/Std   	86703114	         4.175 ns/op	       0 B/op	       0 allocs/op
+BenchmarkIndex/Early/First/Fast  	120817450	         2.978 ns/op	       0 B/op	       0 allocs/op
+BenchmarkIndex/Early/Byte/Std    	100000000	         3.599 ns/op	       0 B/op	       0 allocs/op
+BenchmarkIndex/Early/Byte/Fast   	100000000	         3.301 ns/op	       0 B/op	       0 allocs/op
+BenchmarkIndex/Long/EarlyShared/Std         	18677623	        17.92 ns/op	       0 B/op	       0 allocs/op
+BenchmarkIndex/Long/EarlyShared/Fast        	23202004	        16.05 ns/op	       0 B/op	       0 allocs/op
+BenchmarkExtra/Short/Small/Std              	76937871	         4.802 ns/op	       0 B/op	       0 allocs/op
+BenchmarkExtra/Short/Small/Fast             	100000000	         3.830 ns/op	       0 B/op	       0 allocs/op
+BenchmarkExtra/Long/Prefix/Std              	19912054	        17.93 ns/op	       0 B/op	       0 allocs/op
+BenchmarkExtra/Long/Prefix/Fast             	23152017	        15.66 ns/op	       0 B/op	       0 allocs/op
+PASS
+goos: windows
+goarch: amd64
+pkg: github.com/bobbyz3g/faststd/strings
+cpu: 13th Gen Intel(R) Core(TM) i5-13420H
+BenchmarkIndex/Short/URL/Fast    	85316143	         4.529 ns/op	       0 B/op	       0 allocs/op
+BenchmarkIndex/Short/URL/Std     	54719562	         5.850 ns/op	       0 B/op	       0 allocs/op
+BenchmarkIndex/Early/First/Fast  	121512055	         2.968 ns/op	       0 B/op	       0 allocs/op
+BenchmarkIndex/Early/First/Std   	93884469	         4.115 ns/op	       0 B/op	       0 allocs/op
+BenchmarkIndex/Early/Byte/Fast   	100000000	         3.261 ns/op	       0 B/op	       0 allocs/op
+BenchmarkIndex/Early/Byte/Std    	100000000	         3.657 ns/op	       0 B/op	       0 allocs/op
+BenchmarkIndex/Long/EarlyShared/Fast         	23130448	        15.90 ns/op	       0 B/op	       0 allocs/op
+BenchmarkIndex/Long/EarlyShared/Std          	18759672	        18.35 ns/op	       0 B/op	       0 allocs/op
+BenchmarkExtra/Short/Small/Fast              	93387636	         3.899 ns/op	       0 B/op	       0 allocs/op
+BenchmarkExtra/Short/Small/Std               	76335877	         4.747 ns/op	       0 B/op	       0 allocs/op
+BenchmarkExtra/Long/Prefix/Fast              	23565144	        15.64 ns/op	       0 B/op	       0 allocs/op
+BenchmarkExtra/Long/Prefix/Std               	20135128	        18.00 ns/op	       0 B/op	       0 allocs/op
+PASS
