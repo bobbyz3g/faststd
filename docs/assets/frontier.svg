@@ -1,0 +1,304 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="666" viewBox="0 0 1180 666" role="img" aria-labelledby="title desc">
+<title id="title">faststd strings.Index · empirical Pareto frontier</title>
+<desc id="desc">Short-text latency decreases to the left. Long-text throughput increases upwards. 3 of 65 configurations are non-dominated on the two medians. The second panel enlarges this region.</desc>
+<rect width="1180" height="666" fill="white"/><g font-family="Arial, Helvetica, sans-serif">
+<text x="39.00" y="52.00" font-size="33" font-weight="600" fill="#181b1b" text-anchor="start">String search latency vs. throughput</text>
+<text x="1140.00" y="50.00" font-size="19" font-weight="600" fill="#606767" text-anchor="end">faststd / strings.Index</text>
+<text x="40.00" y="87.00" font-size="18" font-weight="400" fill="#606767" text-anchor="start">64 parameter settings and Go strings.Index   ·   11-round medians   ·   Faster toward the upper left</text>
+<text x="89.00" y="140.00" font-size="21" font-weight="600" fill="#181b1b" text-anchor="start">All configurations</text>
+<g transform="translate(32 340) rotate(-90)">
+<text x="0.00" y="0.00" font-size="17" font-weight="400" fill="#181b1b" text-anchor="middle">64 KiB throughput (GB/s)</text>
+</g>
+<text x="321.50" y="570.00" font-size="17" font-weight="400" fill="#181b1b" text-anchor="middle">Short-text latency (ns/query)</text>
+<path d="M89.00 507.00 h465" stroke="#e2e6e6"/>
+<text x="76.00" y="512.00" font-size="15" font-weight="400" fill="#606767" text-anchor="end">1</text>
+<path d="M89.00 451.17 h465" stroke="#e2e6e6"/>
+<text x="76.00" y="456.17" font-size="15" font-weight="400" fill="#606767" text-anchor="end">2</text>
+<path d="M89.00 395.33 h465" stroke="#e2e6e6"/>
+<text x="76.00" y="400.33" font-size="15" font-weight="400" fill="#606767" text-anchor="end">3</text>
+<path d="M89.00 339.50 h465" stroke="#e2e6e6"/>
+<text x="76.00" y="344.50" font-size="15" font-weight="400" fill="#606767" text-anchor="end">4</text>
+<path d="M89.00 283.67 h465" stroke="#e2e6e6"/>
+<text x="76.00" y="288.67" font-size="15" font-weight="400" fill="#606767" text-anchor="end">5</text>
+<path d="M89.00 227.83 h465" stroke="#e2e6e6"/>
+<text x="76.00" y="232.83" font-size="15" font-weight="400" fill="#606767" text-anchor="end">6</text>
+<path d="M89.00 172.00 h465" stroke="#e2e6e6"/>
+<text x="76.00" y="177.00" font-size="15" font-weight="400" fill="#606767" text-anchor="end">7</text>
+<path d="M89.00 507 v5" stroke="#b3baba"/>
+<text x="89.00" y="535.00" font-size="15" font-weight="400" fill="#606767" text-anchor="middle">90</text>
+<path d="M155.43 507 v5" stroke="#b3baba"/>
+<text x="155.43" y="535.00" font-size="15" font-weight="400" fill="#606767" text-anchor="middle">100</text>
+<path d="M221.86 507 v5" stroke="#b3baba"/>
+<text x="221.86" y="535.00" font-size="15" font-weight="400" fill="#606767" text-anchor="middle">110</text>
+<path d="M288.29 507 v5" stroke="#b3baba"/>
+<text x="288.29" y="535.00" font-size="15" font-weight="400" fill="#606767" text-anchor="middle">120</text>
+<path d="M354.71 507 v5" stroke="#b3baba"/>
+<text x="354.71" y="535.00" font-size="15" font-weight="400" fill="#606767" text-anchor="middle">130</text>
+<path d="M421.14 507 v5" stroke="#b3baba"/>
+<text x="421.14" y="535.00" font-size="15" font-weight="400" fill="#606767" text-anchor="middle">140</text>
+<path d="M487.57 507 v5" stroke="#b3baba"/>
+<text x="487.57" y="535.00" font-size="15" font-weight="400" fill="#606767" text-anchor="middle">150</text>
+<path d="M554.00 507 v5" stroke="#b3baba"/>
+<text x="554.00" y="535.00" font-size="15" font-weight="400" fill="#606767" text-anchor="middle">160</text>
+<path d="M89.00 172 v335 h465" fill="none" stroke="#b3baba"/>
+<g><title>P32-B1-T15 · 108.125 ns · 4.468 GB/s</title>
+<circle cx="209.40" cy="313.38" r="5" fill="#b2bcbd" stroke="white" stroke-width="1.2"/>
+</g>
+<g><title>P32-B1-T31 · 104.125 ns · 4.747 GB/s</title>
+<circle cx="182.83" cy="297.82" r="5" fill="#b2bcbd" stroke="white" stroke-width="1.2"/>
+</g>
+<g><title>P32-B1-T63 · 98.688 ns · 5.037 GB/s</title>
+<circle cx="146.71" cy="281.62" r="5" fill="#b2bcbd" stroke="white" stroke-width="1.2"/>
+</g>
+<g><title>P32-B1-T127 · 102.969 ns · 4.082 GB/s</title>
+<circle cx="175.15" cy="334.90" r="5" fill="#b2bcbd" stroke="white" stroke-width="1.2"/>
+</g>
+<g><title>P32-B2-T15 · 108.594 ns · 5.179 GB/s</title>
+<circle cx="212.52" cy="273.65" r="5" fill="#b2bcbd" stroke="white" stroke-width="1.2"/>
+</g>
+<g><title>P32-B2-T31 · 104.969 ns · 5.393 GB/s</title>
+<circle cx="188.44" cy="261.72" r="5" fill="#b2bcbd" stroke="white" stroke-width="1.2"/>
+</g>
+<g><title>P32-B2-T63 · 100.562 ns · 5.644 GB/s</title>
+<circle cx="159.17" cy="247.72" r="5" fill="#b2bcbd" stroke="white" stroke-width="1.2"/>
+</g>
+<g><title>P32-B2-T127 · 101.281 ns · 4.652 GB/s</title>
+<circle cx="163.94" cy="303.07" r="5" fill="#b2bcbd" stroke="white" stroke-width="1.2"/>
+</g>
+<g><title>P32-B4-T15 · 113.625 ns · 5.142 GB/s</title>
+<circle cx="245.94" cy="275.75" r="5" fill="#b2bcbd" stroke="white" stroke-width="1.2"/>
+</g>
+<g><title>P32-B4-T31 · 104.219 ns · 5.487 GB/s</title>
+<circle cx="183.45" cy="256.47" r="5" fill="#b2bcbd" stroke="white" stroke-width="1.2"/>
+</g>
+<g><title>P32-B4-T127 · 105.656 ns · 4.711 GB/s</title>
+<circle cx="193.00" cy="299.79" r="5" fill="#b2bcbd" stroke="white" stroke-width="1.2"/>
+</g>
+<g><title>P32-B8-T15 · 121.531 ns · 5.053 GB/s</title>
+<circle cx="298.46" cy="280.69" r="5" fill="#b2bcbd" stroke="white" stroke-width="1.2"/>
+</g>
+<g><title>P32-B8-T31 · 115.469 ns · 5.668 GB/s</title>
+<circle cx="258.19" cy="246.37" r="5" fill="#b2bcbd" stroke="white" stroke-width="1.2"/>
+</g>
+<g><title>P32-B8-T63 · 116.781 ns · 5.482 GB/s</title>
+<circle cx="266.90" cy="256.75" r="5" fill="#b2bcbd" stroke="white" stroke-width="1.2"/>
+</g>
+<g><title>P32-B8-T127 · 118.969 ns · 4.603 GB/s</title>
+<circle cx="281.44" cy="305.83" r="5" fill="#b2bcbd" stroke="white" stroke-width="1.2"/>
+</g>
+<g><title>P64-B1-T15 · 111.438 ns · 4.161 GB/s</title>
+<circle cx="231.41" cy="330.51" r="5" fill="#b2bcbd" stroke="white" stroke-width="1.2"/>
+</g>
+<g><title>P64-B1-T31 · 106.688 ns · 4.614 GB/s</title>
+<circle cx="199.85" cy="305.20" r="5" fill="#b2bcbd" stroke="white" stroke-width="1.2"/>
+</g>
+<g><title>P64-B1-T127 · 110.438 ns · 4.088 GB/s</title>
+<circle cx="224.76" cy="334.59" r="5" fill="#b2bcbd" stroke="white" stroke-width="1.2"/>
+</g>
+<g><title>P64-B2-T15 · 113.219 ns · 5.112 GB/s</title>
+<circle cx="243.24" cy="277.43" r="5" fill="#b2bcbd" stroke="white" stroke-width="1.2"/>
+</g>
+<g><title>P64-B2-T31 · 106.156 ns · 5.287 GB/s</title>
+<circle cx="196.32" cy="267.63" r="5" fill="#b2bcbd" stroke="white" stroke-width="1.2"/>
+</g>
+<g><title>P64-B2-T127 · 103.750 ns · 4.718 GB/s</title>
+<circle cx="180.34" cy="299.41" r="5" fill="#b2bcbd" stroke="white" stroke-width="1.2"/>
+</g>
+<g><title>P64-B4-T15 · 111.469 ns · 5.180 GB/s</title>
+<circle cx="231.61" cy="273.63" r="5" fill="#b2bcbd" stroke="white" stroke-width="1.2"/>
+</g>
+<g><title>P64-B4-T31 · 108.312 ns · 5.585 GB/s</title>
+<circle cx="210.65" cy="251.01" r="5" fill="#b2bcbd" stroke="white" stroke-width="1.2"/>
+</g>
+<g><title>P64-B4-T63 · 104.969 ns · 5.869 GB/s</title>
+<circle cx="188.44" cy="235.13" r="5" fill="#b2bcbd" stroke="white" stroke-width="1.2"/>
+</g>
+<g><title>P64-B4-T127 · 103.688 ns · 4.821 GB/s</title>
+<circle cx="179.92" cy="293.65" r="5" fill="#b2bcbd" stroke="white" stroke-width="1.2"/>
+</g>
+<g><title>P64-B8-T15 · 125.531 ns · 5.071 GB/s</title>
+<circle cx="325.03" cy="279.70" r="5" fill="#b2bcbd" stroke="white" stroke-width="1.2"/>
+</g>
+<g><title>P64-B8-T31 · 119.969 ns · 5.543 GB/s</title>
+<circle cx="288.08" cy="253.34" r="5" fill="#b2bcbd" stroke="white" stroke-width="1.2"/>
+</g>
+<g><title>P64-B8-T63 · 111.312 ns · 5.772 GB/s</title>
+<circle cx="230.58" cy="240.59" r="5" fill="#b2bcbd" stroke="white" stroke-width="1.2"/>
+</g>
+<g><title>P64-B8-T127 · 116.750 ns · 4.715 GB/s</title>
+<circle cx="266.70" cy="299.57" r="5" fill="#b2bcbd" stroke="white" stroke-width="1.2"/>
+</g>
+<g><title>P128-B1-T15 · 114.531 ns · 4.487 GB/s</title>
+<circle cx="251.96" cy="312.32" r="5" fill="#b2bcbd" stroke="white" stroke-width="1.2"/>
+</g>
+<g><title>P128-B1-T31 · 111.062 ns · 4.601 GB/s</title>
+<circle cx="228.92" cy="305.95" r="5" fill="#b2bcbd" stroke="white" stroke-width="1.2"/>
+</g>
+<g><title>P128-B1-T63 · 101.375 ns · 5.029 GB/s</title>
+<circle cx="164.56" cy="282.07" r="5" fill="#b2bcbd" stroke="white" stroke-width="1.2"/>
+</g>
+<g><title>P128-B1-T127 · 121.406 ns · 4.018 GB/s</title>
+<circle cx="297.63" cy="338.51" r="5" fill="#b2bcbd" stroke="white" stroke-width="1.2"/>
+</g>
+<g><title>P128-B2-T15 · 112.781 ns · 5.030 GB/s</title>
+<circle cx="240.33" cy="281.98" r="5" fill="#b2bcbd" stroke="white" stroke-width="1.2"/>
+</g>
+<g><title>P128-B2-T31 · 112.656 ns · 5.274 GB/s</title>
+<circle cx="239.50" cy="268.38" r="5" fill="#b2bcbd" stroke="white" stroke-width="1.2"/>
+</g>
+<g><title>P128-B2-T63 · 103.594 ns · 5.731 GB/s</title>
+<circle cx="179.30" cy="242.86" r="5" fill="#b2bcbd" stroke="white" stroke-width="1.2"/>
+</g>
+<g><title>P128-B2-T127 · 107.000 ns · 4.682 GB/s</title>
+<circle cx="201.93" cy="301.43" r="5" fill="#b2bcbd" stroke="white" stroke-width="1.2"/>
+</g>
+<g><title>P128-B4-T15 · 124.469 ns · 5.122 GB/s</title>
+<circle cx="317.97" cy="276.86" r="5" fill="#b2bcbd" stroke="white" stroke-width="1.2"/>
+</g>
+<g><title>P128-B4-T31 · 112.031 ns · 5.538 GB/s</title>
+<circle cx="235.35" cy="253.66" r="5" fill="#b2bcbd" stroke="white" stroke-width="1.2"/>
+</g>
+<g><title>P128-B4-T63 · 104.250 ns · 5.849 GB/s</title>
+<circle cx="183.66" cy="236.26" r="5" fill="#b2bcbd" stroke="white" stroke-width="1.2"/>
+</g>
+<g><title>P128-B4-T127 · 113.844 ns · 4.765 GB/s</title>
+<circle cx="247.39" cy="296.81" r="5" fill="#b2bcbd" stroke="white" stroke-width="1.2"/>
+</g>
+<g><title>P128-B8-T15 · 133.344 ns · 5.113 GB/s</title>
+<circle cx="376.93" cy="277.33" r="5" fill="#b2bcbd" stroke="white" stroke-width="1.2"/>
+</g>
+<g><title>P128-B8-T31 · 125.156 ns · 5.366 GB/s</title>
+<circle cx="322.54" cy="263.24" r="5" fill="#b2bcbd" stroke="white" stroke-width="1.2"/>
+</g>
+<g><title>P128-B8-T63 · 117.219 ns · 5.909 GB/s</title>
+<circle cx="269.81" cy="232.93" r="5" fill="#b2bcbd" stroke="white" stroke-width="1.2"/>
+</g>
+<g><title>P128-B8-T127 · 123.531 ns · 4.718 GB/s</title>
+<circle cx="311.74" cy="299.39" r="5" fill="#b2bcbd" stroke="white" stroke-width="1.2"/>
+</g>
+<g><title>P256-B1-T15 · 127.312 ns · 4.513 GB/s</title>
+<circle cx="336.86" cy="310.88" r="5" fill="#b2bcbd" stroke="white" stroke-width="1.2"/>
+</g>
+<g><title>P256-B1-T31 · 117.875 ns · 4.786 GB/s</title>
+<circle cx="274.17" cy="295.60" r="5" fill="#b2bcbd" stroke="white" stroke-width="1.2"/>
+</g>
+<g><title>P256-B1-T63 · 119.219 ns · 5.013 GB/s</title>
+<circle cx="283.10" cy="282.92" r="5" fill="#b2bcbd" stroke="white" stroke-width="1.2"/>
+</g>
+<g><title>P256-B1-T127 · 120.375 ns · 4.177 GB/s</title>
+<circle cx="290.78" cy="329.62" r="5" fill="#b2bcbd" stroke="white" stroke-width="1.2"/>
+</g>
+<g><title>P256-B2-T15 · 126.031 ns · 5.082 GB/s</title>
+<circle cx="328.35" cy="279.08" r="5" fill="#b2bcbd" stroke="white" stroke-width="1.2"/>
+</g>
+<g><title>P256-B2-T31 · 122.531 ns · 5.499 GB/s</title>
+<circle cx="305.10" cy="255.83" r="5" fill="#b2bcbd" stroke="white" stroke-width="1.2"/>
+</g>
+<g><title>P256-B2-T63 · 119.031 ns · 5.741 GB/s</title>
+<circle cx="281.85" cy="242.27" r="5" fill="#b2bcbd" stroke="white" stroke-width="1.2"/>
+</g>
+<g><title>P256-B2-T127 · 118.500 ns · 4.698 GB/s</title>
+<circle cx="278.32" cy="300.52" r="5" fill="#b2bcbd" stroke="white" stroke-width="1.2"/>
+</g>
+<g><title>P256-B4-T15 · 128.438 ns · 5.096 GB/s</title>
+<circle cx="344.33" cy="278.30" r="5" fill="#b2bcbd" stroke="white" stroke-width="1.2"/>
+</g>
+<g><title>P256-B4-T31 · 127.000 ns · 5.482 GB/s</title>
+<circle cx="334.79" cy="256.76" r="5" fill="#b2bcbd" stroke="white" stroke-width="1.2"/>
+</g>
+<g><title>P256-B4-T63 · 119.406 ns · 5.935 GB/s</title>
+<circle cx="284.34" cy="231.48" r="5" fill="#b2bcbd" stroke="white" stroke-width="1.2"/>
+</g>
+<g><title>P256-B4-T127 · 122.344 ns · 4.660 GB/s</title>
+<circle cx="303.85" cy="302.67" r="5" fill="#b2bcbd" stroke="white" stroke-width="1.2"/>
+</g>
+<g><title>P256-B8-T15 · 146.125 ns · 5.126 GB/s</title>
+<circle cx="461.83" cy="276.63" r="5" fill="#b2bcbd" stroke="white" stroke-width="1.2"/>
+</g>
+<g><title>P256-B8-T31 · 131.562 ns · 5.445 GB/s</title>
+<circle cx="365.09" cy="258.83" r="5" fill="#b2bcbd" stroke="white" stroke-width="1.2"/>
+</g>
+<g><title>P256-B8-T63 · 129.156 ns · 5.748 GB/s</title>
+<circle cx="349.11" cy="241.90" r="5" fill="#b2bcbd" stroke="white" stroke-width="1.2"/>
+</g>
+<g><title>P256-B8-T127 · 137.031 ns · 4.745 GB/s</title>
+<circle cx="401.42" cy="297.93" r="5" fill="#b2bcbd" stroke="white" stroke-width="1.2"/>
+</g>
+<polyline fill="none" stroke="#008765" stroke-width="3.5" stroke-linejoin="round" points="137.16,276.72 138.61,239.21 148.79,230.07 "/>
+<g><title>Std · 101.094 ns · 1.605 GB/s</title>
+<rect x="155.19" y="465.74" width="15" height="15" rx="2" fill="#181b1b" stroke="white" stroke-width="2"/>
+</g>
+<g><title>P32-B4-T63 · 99.000 ns · 5.960 GB/s</title>
+<path d="M148.79 219.07 l11 11 -11 11 -11 -11Z" fill="#6154c9" stroke="white" stroke-width="2"/>
+</g>
+<g><title>P64-B1-T63 · 97.250 ns · 5.124 GB/s</title>
+<circle cx="137.16" cy="276.72" r="7" fill="#008765" stroke="white" stroke-width="2"/>
+</g>
+<g><title>P64-B2-T63 · 97.469 ns · 5.796 GB/s</title>
+<circle cx="138.61" cy="239.21" r="7" fill="#008765" stroke="white" stroke-width="2"/>
+</g>
+<text x="180.69" y="467.24" font-size="16" font-weight="600" fill="#181b1b" text-anchor="start">Go strings.Index</text>
+<text x="180.69" y="488.24" font-size="15" font-weight="400" fill="#606767" text-anchor="start">101.09 ns · 1.60 GB/s</text>
+<text x="667.00" y="140.00" font-size="21" font-weight="600" fill="#181b1b" text-anchor="start">Pareto frontier  ·  detail</text>
+<g transform="translate(610 340) rotate(-90)">
+<text x="0.00" y="0.00" font-size="17" font-weight="400" fill="#181b1b" text-anchor="middle">64 KiB throughput (GB/s)</text>
+</g>
+<text x="899.50" y="570.00" font-size="17" font-weight="400" fill="#181b1b" text-anchor="middle">Short-text latency (ns/query)</text>
+<path d="M667.00 507.00 h465" stroke="#e2e6e6"/>
+<text x="654.00" y="512.00" font-size="15" font-weight="400" fill="#606767" text-anchor="end">5</text>
+<path d="M667.00 451.17 h465" stroke="#e2e6e6"/>
+<text x="654.00" y="456.17" font-size="15" font-weight="400" fill="#606767" text-anchor="end">5.2</text>
+<path d="M667.00 395.33 h465" stroke="#e2e6e6"/>
+<text x="654.00" y="400.33" font-size="15" font-weight="400" fill="#606767" text-anchor="end">5.4</text>
+<path d="M667.00 339.50 h465" stroke="#e2e6e6"/>
+<text x="654.00" y="344.50" font-size="15" font-weight="400" fill="#606767" text-anchor="end">5.6</text>
+<path d="M667.00 283.67 h465" stroke="#e2e6e6"/>
+<text x="654.00" y="288.67" font-size="15" font-weight="400" fill="#606767" text-anchor="end">5.8</text>
+<path d="M667.00 227.83 h465" stroke="#e2e6e6"/>
+<text x="654.00" y="232.83" font-size="15" font-weight="400" fill="#606767" text-anchor="end">6</text>
+<path d="M667.00 172.00 h465" stroke="#e2e6e6"/>
+<text x="654.00" y="177.00" font-size="15" font-weight="400" fill="#606767" text-anchor="end">6.2</text>
+<path d="M667.00 507 v5" stroke="#b3baba"/>
+<text x="667.00" y="535.00" font-size="15" font-weight="400" fill="#606767" text-anchor="middle">96.5</text>
+<path d="M744.50 507 v5" stroke="#b3baba"/>
+<text x="744.50" y="535.00" font-size="15" font-weight="400" fill="#606767" text-anchor="middle">97</text>
+<path d="M822.00 507 v5" stroke="#b3baba"/>
+<text x="822.00" y="535.00" font-size="15" font-weight="400" fill="#606767" text-anchor="middle">97.5</text>
+<path d="M899.50 507 v5" stroke="#b3baba"/>
+<text x="899.50" y="535.00" font-size="15" font-weight="400" fill="#606767" text-anchor="middle">98</text>
+<path d="M977.00 507 v5" stroke="#b3baba"/>
+<text x="977.00" y="535.00" font-size="15" font-weight="400" fill="#606767" text-anchor="middle">98.5</text>
+<path d="M1054.50 507 v5" stroke="#b3baba"/>
+<text x="1054.50" y="535.00" font-size="15" font-weight="400" fill="#606767" text-anchor="middle">99</text>
+<path d="M1132.00 507 v5" stroke="#b3baba"/>
+<text x="1132.00" y="535.00" font-size="15" font-weight="400" fill="#606767" text-anchor="middle">99.5</text>
+<path d="M667.00 172 v335 h465" fill="none" stroke="#b3baba"/>
+<g><title>P32-B1-T63 · 98.688 ns · 5.037 GB/s</title>
+<circle cx="1006.06" cy="496.77" r="5" fill="#b2bcbd" stroke="white" stroke-width="1.2"/>
+</g>
+<polyline fill="none" stroke="#008765" stroke-width="3.5" stroke-linejoin="round" points="783.25,472.25 817.16,284.73 1054.50,239.00 "/>
+<g><title>P32-B4-T63 · 99.000 ns · 5.960 GB/s</title>
+<path d="M1054.50 228.00 l11 11 -11 11 -11 -11Z" fill="#6154c9" stroke="white" stroke-width="2"/>
+</g>
+<g><title>P64-B1-T63 · 97.250 ns · 5.124 GB/s</title>
+<circle cx="783.25" cy="472.25" r="7" fill="#008765" stroke="white" stroke-width="2"/>
+</g>
+<g><title>P64-B2-T63 · 97.469 ns · 5.796 GB/s</title>
+<circle cx="817.16" cy="284.73" r="7" fill="#008765" stroke="white" stroke-width="2"/>
+</g>
+<text x="801.25" y="466.25" font-size="16" font-weight="600" fill="#008765" text-anchor="start">P64-B1-T63</text>
+<text x="801.25" y="487.25" font-size="15" font-weight="400" fill="#606767" text-anchor="start">97.25 ns · 5.12 GB/s</text>
+<text x="835.16" y="306.73" font-size="16" font-weight="600" fill="#008765" text-anchor="start">P64-B2-T63</text>
+<text x="835.16" y="327.73" font-size="15" font-weight="400" fill="#606767" text-anchor="start">97.47 ns · 5.80 GB/s</text>
+<text x="1036.50" y="203.00" font-size="16" font-weight="600" fill="#6154c9" text-anchor="end">faststd default</text>
+<text x="1036.50" y="224.00" font-size="15" font-weight="400" fill="#606767" text-anchor="end">99.00 ns · 5.96 GB/s</text>
+<path d="M84 624 h46" stroke="#008765" stroke-width="3.5"/>
+<circle cx="107.00" cy="624.00" r="7" fill="#008765" stroke="white" stroke-width="2"/>
+<text x="145.00" y="630.00" font-size="17" font-weight="400" fill="#181b1b" text-anchor="start">Measured frontier</text>
+<circle cx="365.00" cy="624.00" r="5" fill="#b2bcbd" stroke="white" stroke-width="1.2"/>
+<text x="385.00" y="630.00" font-size="17" font-weight="400" fill="#181b1b" text-anchor="start">Other configurations</text>
+<path d="M669.00 613.00 l11 11 -11 11 -11 -11Z" fill="#6154c9" stroke="white" stroke-width="2"/>
+<text x="690.00" y="630.00" font-size="17" font-weight="400" fill="#181b1b" text-anchor="start">faststd default</text>
+<rect x="919.50" y="616.50" width="15" height="15" rx="2" fill="#181b1b" stroke="white" stroke-width="2"/>
+<text x="946.00" y="630.00" font-size="17" font-weight="400" fill="#181b1b" text-anchor="start">Go strings.Index</text>
+</g></svg>

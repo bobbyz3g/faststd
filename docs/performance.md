@@ -1,6 +1,6 @@
 # strings.Index 的性能与帕累托分析
 
-[项目首页](../README.md) · [设计与实现](design.md) · [主测原始数据](benchmarks/bench.txt) · [主测 CSV](benchmarks/bench.csv) · [复测原始数据](benchmarks/confirm.txt) · [复测 CSV](benchmarks/confirm.csv)
+[项目首页](../README.md) · [设计与实现](design.md) · [64 组参数扫描](frontier/README.md) · [主测原始数据](benchmarks/bench.txt) · [主测 CSV](benchmarks/bench.csv) · [复测原始数据](benchmarks/confirm.txt) · [复测 CSV](benchmarks/confirm.csv)
 
 **本机的 53 组样本中，faststd 的中位耗时全部低于 Go 标准库，两者的堆分配相同。** 以每组中位耗时和堆分配为目标，faststd 在这批观测值上帕累托支配 `strings.Index`。最小加速比只有 **1.045×**。关注短字符串时，建议先看逐轮波动和自己的查询分布。
 
@@ -26,9 +26,9 @@
 
 几何平均取 `exp(sum(log(rᵢ)) / 53)`，每组权重相等。它描述测试集的整体表现，不能换算成业务端到端的加速。按场景排序后的加速比中位数为 4.526×。最高的 `Long/ASCII` 达到 164.073×，其 1 MiB 文本由相同日志行重复组成，长模式的位表能排除大量窗口。这一构造对跳跃路径特别有利。
 
-## V2 针对的五组输入
+## 五组重点优化的输入
 
-这五组来自早期版本的退化样本。下表用重构后的公开接口重新对照同一次测量中的标准库。V1 没有参与本次计时。
+这五组输入在早期实验中曾出现性能退化。下表对比同一次测量中的 faststd 公开接口和 Go 标准库。
 
 | 场景 | 标准库 ns/op | faststd ns/op | 加速比 | faststd 领先轮数 |
 | --- | ---: | ---: | ---: | ---: |
